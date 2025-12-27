@@ -36,6 +36,12 @@ public void exit() {
    System.out.println("success");
    
    System.out.println("update to master");
+   
+   
+   System.out.println("push to master 2nd comit");
+   
+   
+   
 }
 
 
